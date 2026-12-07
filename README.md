@@ -42,7 +42,7 @@ The Script also exports traffic flying around you, but only matching coalition, 
 * Start DCS, and load a mission, then enable simlink in Navigraph Charts.
 
 ### 4. Verify Installation
-Open simlink v2, and check if DCS World is listed as a third party source.
+Open simlink v2, start an instant action or any local mission, and check if DCS World is listed as a third party source.
 
 <img width="359" height="435" alt="image" src="https://github.com/user-attachments/assets/2a774984-7204-42d3-937d-86c09721ce7b" />
 
