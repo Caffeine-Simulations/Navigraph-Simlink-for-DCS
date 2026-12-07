@@ -2,6 +2,8 @@
 
 This DCS Export Hook exports live mission data to the Navigraph Charts App (Navigraph Unlimited Subscription required).
 
+For more information about Navigraph, Charts and Simlink, see [Navigraph.com](https://navigraph.com/)
+
 ## Ownship Telemetry
 Navigraph Charts shows ownship position, flight path, and other various useful flight data.
 
